@@ -10,4 +10,4 @@ pydantic==2.6.4
 pydantic-settings==2.2.1
 
 # HTTP requests
-requests==2.31.0
+requests==2.32.4
