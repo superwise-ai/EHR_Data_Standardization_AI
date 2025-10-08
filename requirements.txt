@@ -1,0 +1,13 @@
+# Core Streamlit and data processing libraries
+streamlit==1.39.0
+pandas==2.2.2
+numpy==1.26.4
+plotly==5.18.0
+
+# Configuration and validation
+python-dotenv==1.0.1
+pydantic==2.6.4
+pydantic-settings==2.2.1
+
+# HTTP requests
+requests==2.31.0

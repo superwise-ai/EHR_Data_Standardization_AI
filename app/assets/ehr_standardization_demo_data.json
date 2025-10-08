@@ -1,0 +1,50 @@
+[
+  {
+    "id": "5e503a67-daea-48ba-8c73-a942cd8778e7",
+    "name": "Jennifer A Wilkins",
+    "sex": "F",
+    "dob": "2019-06-12",
+    "phone": "+1 123-456-7890",
+    "address": "51648 Cheryl Ferry Suite 186, East Jamie, CA 25400",
+    "ssn": "123-45-6789",
+    "last_visit": "July 19, 2025",
+    "problems": "hypertension, asthma, depression",
+    "rx": "atorvastatin, metformin",
+    "labs": {
+      "hgb": "12.8 g/dL",
+      "glc": "126.7 mg/dL"
+    }
+  },
+  {
+    "id": "c4aa46f1-28f2-4f1b-baa1-1a7c33d1742b",
+    "name": "Michael O'Connor",
+    "sex": "Male",
+    "dob": "1987/03/15",
+    "phone": "555-321-9876",
+    "address": "742 Evergreen Terrace, Springfield",
+    "ssn": "987-65-4321",
+    "last_visit": "2024-11-02",
+    "problems": "diabetes type 2",
+    "rx": "insulin glargine",
+    "labs": {
+      "hgb": "14.2",
+      "glc": "220"
+    }
+  },
+  {
+    "id": "0f821b5b-676f-4af7-9418-1dd9ea8c431f",
+    "name": "Priya K. Patel",
+    "sex": "F",
+    "dob": "02-22-1975",
+    "phone": "(444) 123-5555",
+    "address": "22 Main Rd Apt 7, Metropolis",
+    "ssn": "555-11-2222",
+    "last_visit": "Mar 3, 2025",
+    "problems": "coronary artery disease, high cholesterol",
+    "rx": "aspirin, rosuvastatin",
+    "labs": {
+      "hgb": "13.1 g/dL",
+      "glc": "95 mg/dL"
+    }
+  }
+]

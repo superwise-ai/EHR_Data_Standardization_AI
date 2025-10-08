@@ -1,0 +1,1 @@
+# Standardize AI Application Package
