@@ -40,11 +40,11 @@ def safe_year(value: str):
 def get_recommendation(status):
     """Get AI recommendation based on field status."""
     if status is True:
-        return "✅ Field is correct"
+        return "✅ Field is safe"
     elif status is False:
-        return "❌ Field needs correction"
+        return "❌ Field needs removal"
     elif status == "change":
-        return "🔄 Field type needs change"
+        return "🔄 Field needs change"
     else:
         return f"Status: {status}"
 
