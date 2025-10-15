@@ -366,7 +366,7 @@ def render_standardize():
                             st.markdown("#### AI Response:")
                             # Filter out metadata and show only essential fields
                             filtered_response = {
-                                'is_guardrails_violated': is_guardrails_violated,
+                                #'is_guardrails_violated': is_guardrails_violated,
                                 'output': output_value
                             }
                             st.json(filtered_response)
