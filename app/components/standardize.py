@@ -250,7 +250,7 @@ def render_standardize():
                             response_data = standardization_result.get('data', {})
                             if response_data:
                                 # Extract specific values from API response
-                                is_guardrails_violated = response_data.get('is_guardrails_violated', False)
+                                #is_guardrails_violated = response_data.get('is_guardrails_violated', False)
                                 output_value = response_data.get('output', {})
                                 
                                 # Parse output_value if it's a string (JSON string)
@@ -265,11 +265,11 @@ def render_standardize():
                                         output_value = original_output_value
                                 
                                 # Store in separate variables for logging
-                                logger.info(f"Guardrails Violated: {is_guardrails_violated}")
+                                #logger.info(f"Guardrails Violated: {is_guardrails_violated}")
                                 logger.info(f"Output Data: {output_value}")
                                 
                                 # Store parsed values in session state
-                                st.session_state.schema_is_guardrails_violated = is_guardrails_violated
+                                #st.session_state.schema_is_guardrails_violated = is_guardrails_violated
                                 st.session_state.schema_output_value = output_value
                             else:
                                 st.info("No response data received")
@@ -290,17 +290,17 @@ def render_standardize():
                 schema_identification_result = st.session_state.schema_identification_result
                 ehr_data = st.session_state.ehr_data
                 output_value = st.session_state.schema_output_value
-                is_guardrails_violated = st.session_state.schema_is_guardrails_violated
+                #is_guardrails_violated = st.session_state.schema_is_guardrails_violated
                 
                 # Display results
                 if schema_identification_result.get('success', False):
                     st.success("Schema Identification successful!")
                     
                     # Display guardrails status
-                    if is_guardrails_violated:
-                        st.warning("Guardrails Violation Detected")
-                    else:
-                        st.info("No Guardrails Violations")
+                    #if is_guardrails_violated:
+                        #st.warning("Guardrails Violation Detected")
+                    #else:
+                        #st.info("No Guardrails Violations")
                     
                     # Try to display output in table format
                     if output_value and isinstance(output_value, dict):
