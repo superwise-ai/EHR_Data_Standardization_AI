@@ -18,4 +18,4 @@ pytest-cov==4.1.0
 
 # Linting & Formatting
 flake8==6.1.0
-black==23.12.1
+black==24.3.0
