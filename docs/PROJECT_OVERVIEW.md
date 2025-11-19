@@ -27,6 +27,12 @@ ehr_data_standardization_ai/
 │   └── main.py                  # Main application entry point
 ├── synthetic_data/              # Synthetic EHR data files
 │   └── ehr_standardization_demo_data.json # Demo data (JSON)
+├── tests/                       # Test files
+│   ├── __init__.py             # Test package initialization
+│   ├── conftest.py             # Pytest fixtures and configuration
+│   ├── test_main.py            # Main application tests
+│   ├── test_api_client.py      # API client tests
+│   └── test_standardize.py     # Standardization component tests
 ├── docs/                        # Documentation files
 │   ├── DOCKER_README.md         # Docker setup guide
 │   ├── PROJECT_OVERVIEW.md      # Project architecture overview
@@ -34,7 +40,10 @@ ehr_data_standardization_ai/
 ├── requirements.txt             # Python dependencies
 ├── docker-compose.yml          # Docker configuration
 ├── Dockerfile                  # Docker image definition
+├── .flake8                     # Linting configuration
+├── pyproject.toml             # Black formatting and pytest configuration
 ├── env.example                 # Environment variables template
+├── LICENSE                     # MIT License file
 ├── PROJECT_OVERVIEW.md         # Project architecture overview
 └── README.md                   # Project documentation
 ```

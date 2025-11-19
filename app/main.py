@@ -7,7 +7,6 @@ It handles page routing and application initialization.
 
 import streamlit as st
 import sys
-import os
 from pathlib import Path
 
 # Add the app directory to the Python path
@@ -31,36 +30,38 @@ st.set_page_config(
     page_title=config.APP_NAME,
     page_icon="app/assets/Group 11.svg",
     layout="wide",
-    initial_sidebar_state="collapsed"
+    initial_sidebar_state="collapsed",
 )
+
 
 def main():
     """Main application function."""
     try:
         # Apply global CSS styles
         st.markdown(get_global_styles(), unsafe_allow_html=True)
-        
+
         # Initialize session state
-        if 'current_page' not in st.session_state:
-            st.session_state.current_page = 'landing'
-        
+        if "current_page" not in st.session_state:
+            st.session_state.current_page = "landing"
+
         # Render header (always visible)
         render_header()
-        
+
         # Route to appropriate page based on session state
-        if st.session_state.current_page == 'landing':
+        if st.session_state.current_page == "landing":
             render_landing_page()
-        elif st.session_state.current_page == 'standardize':
+        elif st.session_state.current_page == "standardize":
             render_standardize()
         else:
             # Default to landing page
-            st.session_state.current_page = 'landing'
+            st.session_state.current_page = "landing"
             render_landing_page()
-            
+
     except Exception as e:
         logger.error(f"Application error: {str(e)}")
         st.error("An error occurred. Please refresh the page.")
         st.stop()
+
 
 if __name__ == "__main__":
     main()

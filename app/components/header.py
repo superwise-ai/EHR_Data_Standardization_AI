@@ -18,20 +18,22 @@ encoded = base64.b64encode(data).decode()
 
 logger = setup_logger(__name__)
 
+
 def create_header():
     """
     Creates the main header component with logo and navigation.
-    
+
     Returns:
         None: Renders the header directly to the Streamlit app
     """
     logger.info("📋 Creating application header")
-    
+
     # Load header CSS styles
     st.markdown(get_header_styles(), unsafe_allow_html=True)
-    
+
     # Create simple header container (same for all pages)
-    st.markdown(f"""
+    st.markdown(
+        f"""
     <div class="header-container">
         <div class="header-left">
             <img src="data:image/svg+xml;base64,{encoded}" alt="SUPERWISE Logo" class="header-logo">
@@ -41,7 +43,10 @@ def create_header():
             </div>
         </div>
     </div>
-    """, unsafe_allow_html=True)
+    """,
+        unsafe_allow_html=True,
+    )
+
 
 def render_header():
     """Wrapper function to maintain compatibility."""

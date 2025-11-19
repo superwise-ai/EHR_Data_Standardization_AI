@@ -3,7 +3,7 @@
 <a href="https://superwise.ai/" target="_blank">
 <img src="app/assets/superwise_logo.svg" alt="SUPERWISE® Logo" width="350"/></a>
 
-**Powered by SUPERWISE® — Leading AI Governance, Risk & Compliance Solutions**
+**Powered by SUPERWISE® — Leading Agentic Governance & Operations Solutions**
 
 [![Powered by SUPERWISE®](https://img.shields.io/badge/Powered%20by-SUPERWISE®-0052CC?style=for-the-badge&logo=superuser)](https://superwise.ai)
 [![AI Data Standardization](https://img.shields.io/badge/AI%20Data-Standardization-00A86B?style=for-the-badge&logo=ai)](https://superwise.ai)
@@ -14,6 +14,18 @@
 # EHR Data Standardization AI
 
 A modern AI-powered EHR Data Standardization System built with Streamlit, featuring intelligent schema identification and standardization using Superwise AI integration for healthcare data processing.
+
+## What You're Seeing
+
+This demo shows how two AI agents work together to transform messy, unstandardized Electronic Health Record (EHR) data into clean, privacy‑safe, FHIR‑formatted data that can be safely shared or analyzed.
+
+**Step 1 – Schema Identification:**
+The first agent reviews only the structure of the incoming dataset—just the field names, not the patient data itself. It automatically detects which fields contain protected health information (PHI/PII) such as names, phone numbers, or addresses and flags them for removal. Date fields are marked for transformation so that only the year is retained, keeping the data HIPAA compliant.
+
+**Step 2 – Data Standardization:**
+After sensitive fields are removed, the second agent reformats the cleaned records into the international FHIR (Fast Healthcare Interoperability Resources) standard. This produces a consistent, machine‑readable bundle where patients, encounters, diagnoses, labs, and medications are structured according to modern healthcare data exchange standards.
+
+Together, these steps illustrate how AI can automate HIPAA‑compliant data cleaning and standardization—unlocking the ability to use real‑world health data safely for research, analytics, or interoperability.
 
 ## 🏢 **Ready for Business?**
 
@@ -93,24 +105,23 @@ A modern AI-powered EHR Data Standardization System built with Streamlit, featur
 - **📋 Schema Identification**: AI-powered analysis of EHR data structure and field mapping
 - **🔄 Data Standardization**: Automated conversion of EHR data to FHIR-compliant format
 - **📊 Field Analysis**: Comprehensive field-by-field analysis with AI recommendations
-- **🛡️ Guardrails Monitoring**: Real-time compliance checking and violation detection
 - **📈 Interactive Dashboard**: Modern, responsive interface with real-time processing
 - **🤖 AI Integration**: Superwise AI-powered data processing and standardization
 - **📱 Responsive Design**: Clean, professional UI with header-based navigation
 - **🔧 Docker Support**: Full containerization for easy deployment
 
-## 🛡️ Guardrails & Compliance
+## 📊 Compliance & Monitoring
 
-### **Guardrails System**
-- **Real-time Violation Detection**: Automated monitoring of data compliance and standardization rules
-- **Compliance Tracking**: Visual guardrail status indicators and violation counts
+### **Compliance System**
+- **Real-time Compliance Detection**: Automated monitoring of data compliance and standardization rules
+- **Compliance Tracking**: Visual compliance status indicators and violation counts
 - **Risk Assessment**: Data quality scoring with critical alert prioritization
-- **Activity Monitoring**: Guardrail violations appear in real-time processing feedback
+- **Activity Monitoring**: Compliance violations appear in real-time processing feedback
 
-**Where to Find Guardrails:**
-- **Standardization Results**: View guardrail violations in processing results
+**Where to Find Compliance:**
+- **Standardization Results**: View compliance violations in processing results
 - **Field Analysis**: Check individual field compliance status
-- **Processing Feedback**: Monitor real-time guardrail alerts during data processing
+- **Processing Feedback**: Monitor real-time compliance alerts during data processing
 - **AI Recommendations**: Analyze compliance recommendations from Superwise AI
 
 ### **Telemetry & Monitoring**
@@ -147,10 +158,23 @@ ehr_data_standardization_ai/
 │   └── main.py                  # Main application entry point
 ├── synthetic_data/              # Synthetic EHR data files
 │   └── ehr_standardization_demo_data.json # Demo data (JSON)
+├── tests/                       # Test files
+│   ├── __init__.py             # Test package initialization
+│   ├── conftest.py             # Pytest fixtures and configuration
+│   ├── test_main.py            # Main application tests
+│   ├── test_api_client.py      # API client tests
+│   └── test_standardize.py     # Standardization component tests
+├── docs/                        # Documentation files
+│   ├── DOCKER_README.md         # Docker setup guide
+│   ├── PROJECT_OVERVIEW.md      # Project architecture overview
+│   └── SUPERWISE_AGENT_SETUP_GUIDE.md # Superwise Agent setup guide
 ├── requirements.txt             # Python dependencies
 ├── docker-compose.yml          # Docker configuration
 ├── Dockerfile                  # Docker image definition
+├── .flake8                     # Linting configuration
+├── pyproject.toml             # Black formatting and pytest configuration
 ├── env.example                 # Environment variables template
+├── LICENSE                     # MIT License file
 ├── PROJECT_OVERVIEW.md         # Project architecture overview
 └── README.md                   # This file
 ```
