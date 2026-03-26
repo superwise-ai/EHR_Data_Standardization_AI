@@ -1,5 +1,5 @@
 # Core Streamlit and data processing libraries
-streamlit==1.39.0
+streamlit==1.54.0
 pandas==2.2.2
 numpy==1.26.4
 plotly==5.18.0
